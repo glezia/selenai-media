@@ -1,0 +1,809 @@
+{
+ "org": "6b16f6806c1da5cc0a8310af",
+ "canales": {
+  "LI": "6b1730065ead0a865d4cfd2f",
+  "TT": "6b1732935ead0a865d4d1ab2",
+  "IG": "6b172f725ead0a865d4cefb8"
+ },
+ "items": [
+  {
+   "fecha": "2027-01-08",
+   "canal": "LI",
+   "dueAt": "2027-01-08T08:45:00+01:00",
+   "accion": "crear",
+   "texto": "Un propósito realista para 2027: aprender IA con una tarea de verdad y 10 minutos al día.\n\nEste prompt genera el plan: «Trabajo como [puesto]. Dame un plan de 7 días, 10 minutos al día, para aprender a usar la IA en [tarea]. Un ejercicio práctico por día».\n\nDespués, revisa que los ejercicios sean de tu trabajo y que ninguno pida datos personales.\n\n¿Tu equipo ya usa IA, pero cada uno a su manera? Hacemos formación a medida, bonificable por FUNDAE. Cuéntanos tu caso en un diagnóstico gratuito de 30 minutos: selenai.com/contacto\n\n#InteligenciaArtificial #IAconCriterio #FormacionIA",
+   "assetIds": [
+    "6b2da01d2b8b9c73faa31488",
+    "6b2da01eb82bb738b65eeeac",
+    "6b2da01fdf13c6a677f03afc",
+    "6b2da01f2b8b9c73faa3148c",
+    "6b2da020af692e3df91474e2",
+    "6b2da021046e2402d3483b5c"
+   ],
+   "tipo": "imagenes",
+   "ia": false
+  },
+  {
+   "fecha": "2027-01-08",
+   "canal": "TT",
+   "dueAt": "2027-01-08T21:00:00+01:00",
+   "accion": "crear",
+   "texto": "Un plan de 7 días para aprender IA en tu trabajo, con un solo prompt.\n\nEl reto de 7 días con IA es gratis en la comunidad SelenAI (apartado Guías de Instagram). Entra desde el enlace de la bio.\n\n#InteligenciaArtificial #IAconCriterio #AprendeIA",
+   "assetIds": [
+    "6b2da01d2b8b9c73faa31488",
+    "6b2da01eb82bb738b65eeeac",
+    "6b2da01fdf13c6a677f03afc",
+    "6b2da01f2b8b9c73faa3148c",
+    "6b2da020af692e3df91474e2",
+    "6b2da021046e2402d3483b5c"
+   ],
+   "tipo": "imagenes",
+   "ia": false
+  },
+  {
+   "fecha": "2027-01-09",
+   "canal": "LI",
+   "dueAt": "2027-01-09T16:00:00+01:00",
+   "accion": "activar_borrador",
+   "postId": "6b2c6e5f19ced2050a81f128"
+  },
+  {
+   "fecha": "2027-01-10",
+   "canal": "LI",
+   "dueAt": "2027-01-10T12:00:00+01:00",
+   "accion": "crear",
+   "texto": "¿Le preguntas a la IA por algo de esta semana? Puede responderte con lo de hace meses.\n\nMuchas veces la IA responde con lo que aprendió, no con lo que ha pasado hoy.\n\nPregúntale: «¿De qué fecha es esta información?» y pide el enlace. Si no te da una fuente, compruébalo en un medio fiable.\n\nLa IA no siempre está al día. Tú sí puedes estarlo.\n\n¿Tu equipo ya usa IA, pero cada uno a su manera? Hacemos formación a medida, bonificable por FUNDAE. Cuéntanos tu caso en un diagnóstico gratuito de 30 minutos: selenai.com/contacto\n\n#InteligenciaArtificial #IAconCriterio #ChatGPT #ProductividadConIA\n\n(Vídeo y voces generados con IA.)",
+   "assetIds": [
+    "6b2da012b82bb738b65eee9c"
+   ],
+   "tipo": "video",
+   "ia": true
+  },
+  {
+   "fecha": "2027-01-10",
+   "canal": "TT",
+   "dueAt": "2027-01-10T21:00:00+01:00",
+   "accion": "crear",
+   "texto": "¿Le preguntas a la IA por algo de esta semana? Puede responderte con lo de hace meses. Muchas veces la IA responde con lo que aprendió, no con lo que ha pasado hoy.\n\nLa guía «Verifica» (5 comprobaciones para revisar lo que dice la IA) es gratis en la comunidad SelenAI (apartado Guías de Instagram). Entra desde el enlace de la bio.\n\n#InteligenciaArtificial #IAconCriterio #ChatGPT #ProductividadConIA",
+   "assetIds": [
+    "6b2da012b82bb738b65eee9c"
+   ],
+   "tipo": "video",
+   "ia": true
+  },
+  {
+   "fecha": "2027-01-11",
+   "canal": "LI",
+   "dueAt": "2027-01-11T08:45:00+01:00",
+   "accion": "crear",
+   "texto": "«Cuanto más largo el prompt, mejor.» No exactamente: importa que sea claro.\n\nLo que de verdad importa es el objetivo, el contexto y el formato. Con eso la IA sabe qué hacer.\n\nUn prompt largo y confuso suele dar peor resultado: si lo ordenas y quitas lo que sobra, mejora.\n\nUn ejemplo corto y bueno: «Resume este informe en 3 puntos para mi jefa, en tono directo.»\n\n¿Tu equipo ya usa IA, pero cada uno a su manera? Hacemos formación a medida, bonificable por FUNDAE. Cuéntanos tu caso en un diagnóstico gratuito de 30 minutos: selenai.com/contacto\n\n#InteligenciaArtificial #IAconCriterio #PromptsIA #AprendeIA\n\n(Vídeo y voces generados con IA.)",
+   "assetIds": [
+    "6b2da014af692e3df91474ce"
+   ],
+   "tipo": "video",
+   "ia": true
+  },
+  {
+   "fecha": "2027-01-11",
+   "canal": "TT",
+   "dueAt": "2027-01-11T21:00:00+01:00",
+   "accion": "crear",
+   "texto": "«Cuanto más largo el prompt, mejor.» No exactamente: importa que sea claro. Lo que de verdad importa es el objetivo, el contexto y el formato. Con eso la IA sabe qué hacer.\n\nLa guía «Prompts» (20 prompts de trabajo) es gratis en la comunidad SelenAI (apartado Guías de Instagram). Entra desde el enlace de la bio.\n\n#InteligenciaArtificial #IAconCriterio #PromptsIA #AprendeIA",
+   "assetIds": [
+    "6b2da014af692e3df91474ce"
+   ],
+   "tipo": "video",
+   "ia": true
+  },
+  {
+   "fecha": "2027-01-12",
+   "canal": "LI",
+   "dueAt": "2027-01-12T16:00:00+01:00",
+   "accion": "crear",
+   "texto": "Día 25: arrastrar piedras. Día 26: zarpar. Día 27: llegar. Día 28: vuelta a empezar.\n\nEs el parte de trabajo de Merer, un jefe de equipo que llevaba caliza en barco desde las canteras de Tura hasta Guiza hace unos 4.500 años. Anotaba dónde cargaban, cuándo salían y dónde dormían.\n\nGracias a ese registro sabemos algo de quienes trabajaron para la Gran Pirámide. Y también dónde acaba lo que sabemos:\n- El diario no dice para qué parte era la piedra. Que fuera para la capa blanca exterior es la hipótesis de Pierre Tallet, el arqueólogo que lo estudió.\n- Cómo se subieron los bloques todavía se discute.\n\nSeparar el dato de la hipótesis sirve para la historia y también para leer lo que responde una IA.\n\n¿Cómo usa hoy la IA tu equipo? Lo repasamos juntos en un diagnóstico gratuito de 30 minutos: selenai.com/contacto\n\nLas fotos de Guiza, del bloque y del satélite son reales. La capa blanca, la cantera y las barcas son recreaciones, y las frases del parte son un resumen nuestro.\nFotos: Warren LeMay (CC0); Jorge Láscar, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0), recortada; CaptMondo, CC BY 2.5 (https://creativecommons.org/licenses/by/2.5), recortada; Library of Congress; NASA HLS/Landsat. La voz del vídeo está generada con IA.\n\n#Historia #Formación #InteligenciaArtificial",
+   "urls": [
+    "https://raw.githubusercontent.com/glezia/selenai-media/claude/project-thread-kbcr5s/cola/2027-01-12/piramide_reel_linkedin_cierre-nuevo_con_portada.mp4"
+   ],
+   "tipo": "video",
+   "ia": true
+  },
+  {
+   "fecha": "2027-01-12",
+   "canal": "TT",
+   "dueAt": "2027-01-12T18:00:00+01:00",
+   "accion": "crear",
+   "texto": "El parte de trabajo de un jefe de equipo que llevaba piedra a Guiza hace unos 4.500 años. 📜 Fotos reales y recreaciones 3D. Que la piedra fuera para la capa blanca es una hipótesis. Fotos: Warren LeMay (CC0), Jorge Láscar (CC BY 2.0, recortada), CaptMondo (CC BY 2.5, recortada), Library of Congress y NASA. Voz generada con IA.\n\nSíguenos para aprender IA en comunidad. Entra desde el enlace de la bio o en selenai.com\n\n#Egipto #Historia #AprendeEnTikTok #SelenAI",
+   "assetIds": [
+    "6b31b88cb732f321afa82771"
+   ],
+   "tipo": "video",
+   "ia": true
+  },
+  {
+   "fecha": "2027-01-13",
+   "canal": "LI",
+   "dueAt": "2027-01-13T08:45:00+01:00",
+   "accion": "crear",
+   "texto": "Cómo entender una fórmula de Excel heredada: pedir a la IA que la explique paso a paso y que dé un ejemplo con números inventados. Después se comprueba en la hoja.\n\nSi diriges un equipo y quieres que use la IA con criterio, empezamos con un diagnóstico gratuito de 30 minutos, sin compromiso: selenai.com/contacto\n\n#InteligenciaArtificial #IAconCriterio\n\n(Vídeo y voces generados con IA.)",
+   "assetIds": [
+    "6b2da017df13c6a677f03af3"
+   ],
+   "tipo": "video",
+   "ia": true
+  },
+  {
+   "fecha": "2027-01-13",
+   "canal": "TT",
+   "dueAt": "2027-01-13T21:00:00+01:00",
+   "accion": "crear",
+   "texto": "¿Una fórmula que nadie entiende? Pide que te la explique y compruébala.\n\nLa guía «Excel» (fórmulas y prompts para trabajar con Excel) es gratis en la comunidad SelenAI (apartado Guías de Instagram). Entra desde el enlace de la bio.\n\n#InteligenciaArtificial #IAconCriterio",
+   "assetIds": [
+    "6b2da017df13c6a677f03af3"
+   ],
+   "tipo": "video",
+   "ia": true
+  },
+  {
+   "fecha": "2027-01-14",
+   "canal": "LI",
+   "dueAt": "2027-01-14T16:00:00+01:00",
+   "accion": "crear",
+   "texto": "Cuando le preguntas algo a una IA, ¿por dónde viaja la pregunta?\n\nMucha gente diría que por satélite. Pero más del 99 % de los datos internacionales va por cables submarinos:\n- El aire solo lo pisa entre el móvil y la antena.\n- El cable Marea une Bilbao y Virginia: 6.600 kilómetros, con tramos a más de 5.000 metros de profundidad.\n- La luz lo recorre en unas 33 milésimas de segundo.\n- Ida y vuelta entre España y Virginia, medida en la red: unas 98 milésimas. Lo que dura un parpadeo rápido.\n\nPor eso, cuando una respuesta tarda, casi nunca es por la distancia. El modelo la está escribiendo trocito a trocito.\n\nTiene una consecuencia práctica: si quieres respuestas más rápidas, pide respuestas más cortas.\n\nUna política clara de uso de IA protege a la empresa y a su equipo. La vemos en un diagnóstico gratuito de 30 minutos, sin compromiso: selenai.com/contacto\n\nFuentes:\nCable Marea (Telxius): https://telxius.com/en/cables/marea/\nDatos por cable submarino (UIT): https://www.itu.int/en/mediacentre/Pages/PR-2025-02-27-submarine-cables-summit-nigeria.aspx\nCómo son los cables (TeleGeography): https://www2.telegeography.com/submarine-cable-faqs-frequently-asked-questions\nLatencia España-Virginia (Economize): https://www.economize.cloud/resources/aws/latency/eu-south-2-vs-us-east-1/\n\nEs un ejemplo: no siempre responde un centro de datos de Virginia. Las 33 milésimas son un cálculo propio. Escenas recreadas en 3D y ruta aproximada. Textura de la Tierra: Solar System Scope (CC BY 4.0). La voz del vídeo está generada con IA.\n\n#InteligenciaArtificial #Tecnología #Formación",
+   "urls": [
+    "https://raw.githubusercontent.com/glezia/selenai-media/claude/project-thread-kbcr5s/cola/2027-01-14/viaje-pregunta_reel_linkedin_cierre-nuevo_con_portada.mp4"
+   ],
+   "tipo": "video",
+   "ia": true
+  },
+  {
+   "fecha": "2027-01-14",
+   "canal": "TT",
+   "dueAt": "2027-01-14T18:00:00+01:00",
+   "accion": "crear",
+   "texto": "Tu pregunta a la IA no va por satélite 🌊 Va por un cable en el fondo del mar, convertida en luz: de Bilbao a Virginia en unas 33 milésimas. Escenas recreadas en 3D y ruta aproximada. Tierra: Solar System Scope (CC BY 4.0). Voz generada con IA.\n\nSíguenos para aprender IA en comunidad. Entra desde el enlace de la bio o en selenai.com\n\n#InteligenciaArtificial #Internet #AprendeEnTikTok #SelenAI",
+   "assetIds": [
+    "6b31b88d99ac07dd4d3e876e"
+   ],
+   "tipo": "video",
+   "ia": true
+  },
+  {
+   "fecha": "2027-01-15",
+   "canal": "LI",
+   "dueAt": "2027-01-15T08:45:00+01:00",
+   "accion": "crear",
+   "texto": "Cinco prompts para trabajar con Excel y un asistente de IA: explicar una fórmula, crearla, limpiar una columna, proponer una tabla dinámica y entender un error.\n\nDos reglas: no pegar datos reales y probar cada fórmula con filas cuyo resultado ya se conoce.\n\nSi diriges un equipo y quieres que use la IA con criterio, empezamos con un diagnóstico gratuito de 30 minutos, sin compromiso: selenai.com/contacto\n\n#InteligenciaArtificial #IAconCriterio #Excel",
+   "urls": [
+    "https://raw.githubusercontent.com/glezia/selenai-media/claude/project-thread-kbcr5s/cola/2027-01-15/linkedin_tiktok/01_pagina_linkedin_tiktok.png",
+    "https://raw.githubusercontent.com/glezia/selenai-media/claude/project-thread-kbcr5s/cola/2027-01-15/linkedin_tiktok/02_pagina_linkedin_tiktok.png",
+    "https://raw.githubusercontent.com/glezia/selenai-media/claude/project-thread-kbcr5s/cola/2027-01-15/linkedin_tiktok/03_pagina_linkedin_tiktok.png",
+    "https://raw.githubusercontent.com/glezia/selenai-media/claude/project-thread-kbcr5s/cola/2027-01-15/linkedin_tiktok/04_pagina_linkedin_tiktok.png",
+    "https://raw.githubusercontent.com/glezia/selenai-media/claude/project-thread-kbcr5s/cola/2027-01-15/linkedin_tiktok/05_pagina_linkedin_tiktok.png",
+    "https://raw.githubusercontent.com/glezia/selenai-media/claude/project-thread-kbcr5s/cola/2027-01-15/linkedin_tiktok/06_pagina_linkedin_tiktok.png",
+    "https://raw.githubusercontent.com/glezia/selenai-media/claude/project-thread-kbcr5s/cola/2027-01-15/linkedin_tiktok/07_pagina_linkedin_tiktok.png"
+   ],
+   "tipo": "imagenes",
+   "ia": false
+  },
+  {
+   "fecha": "2027-01-15",
+   "canal": "IG",
+   "dueAt": "2027-01-15T21:00:00+01:00",
+   "accion": "crear",
+   "texto": "5 prompts para Excel: explicar, crear, limpiar, resumir y entender errores. Comenta EXCEL y te envío la guía gratis.\n\nNo pegues datos personales: trabaja con columnas y filas de ejemplo. La IA propone la fórmula, tú la pruebas.\n\nPrueba siempre con 3 filas cuyo resultado ya sepas.\n\nComenta EXCEL y te la envío por privado.\n\n#InteligenciaArtificial #IAconCriterio #Excel #ProductividadConIA",
+   "urls": [
+    "https://raw.githubusercontent.com/glezia/selenai-media/claude/project-thread-kbcr5s/cola/2027-01-15/con_musica/01_pagina_instagram_musica.mp4",
+    "https://raw.githubusercontent.com/glezia/selenai-media/claude/project-thread-kbcr5s/cola/2027-01-15/02_pagina.png",
+    "https://raw.githubusercontent.com/glezia/selenai-media/claude/project-thread-kbcr5s/cola/2027-01-15/03_pagina.png",
+    "https://raw.githubusercontent.com/glezia/selenai-media/claude/project-thread-kbcr5s/cola/2027-01-15/04_pagina.png",
+    "https://raw.githubusercontent.com/glezia/selenai-media/claude/project-thread-kbcr5s/cola/2027-01-15/05_pagina.png",
+    "https://raw.githubusercontent.com/glezia/selenai-media/claude/project-thread-kbcr5s/cola/2027-01-15/06_pagina.png",
+    "https://raw.githubusercontent.com/glezia/selenai-media/claude/project-thread-kbcr5s/cola/2027-01-15/07_pagina.png"
+   ],
+   "tipo": "carrusel",
+   "ia": false
+  },
+  {
+   "fecha": "2027-01-15",
+   "canal": "TT",
+   "dueAt": "2027-01-15T21:00:00+01:00",
+   "accion": "crear",
+   "texto": "5 prompts para Excel que puedes copiar hoy. Prueba siempre la fórmula antes de fiarte.\n\nLa guía «Excel» (fórmulas y prompts para trabajar con Excel) es gratis en la comunidad SelenAI (apartado Guías de Instagram). Entra desde el enlace de la bio.\n\n#InteligenciaArtificial #IAconCriterio #Excel",
+   "urls": [
+    "https://raw.githubusercontent.com/glezia/selenai-media/claude/project-thread-kbcr5s/cola/2027-01-15/linkedin_tiktok/01_pagina_linkedin_tiktok.png",
+    "https://raw.githubusercontent.com/glezia/selenai-media/claude/project-thread-kbcr5s/cola/2027-01-15/linkedin_tiktok/02_pagina_linkedin_tiktok.png",
+    "https://raw.githubusercontent.com/glezia/selenai-media/claude/project-thread-kbcr5s/cola/2027-01-15/linkedin_tiktok/03_pagina_linkedin_tiktok.png",
+    "https://raw.githubusercontent.com/glezia/selenai-media/claude/project-thread-kbcr5s/cola/2027-01-15/linkedin_tiktok/04_pagina_linkedin_tiktok.png",
+    "https://raw.githubusercontent.com/glezia/selenai-media/claude/project-thread-kbcr5s/cola/2027-01-15/linkedin_tiktok/05_pagina_linkedin_tiktok.png",
+    "https://raw.githubusercontent.com/glezia/selenai-media/claude/project-thread-kbcr5s/cola/2027-01-15/linkedin_tiktok/06_pagina_linkedin_tiktok.png",
+    "https://raw.githubusercontent.com/glezia/selenai-media/claude/project-thread-kbcr5s/cola/2027-01-15/linkedin_tiktok/07_pagina_linkedin_tiktok.png"
+   ],
+   "tipo": "imagenes",
+   "ia": false
+  },
+  {
+   "fecha": "2027-01-16",
+   "canal": "LI",
+   "dueAt": "2027-01-16T16:00:00+01:00",
+   "accion": "crear",
+   "texto": "Un reloj mecánico no corre. Frena. Cinco veces por segundo.\n\nEl muelle quiere soltar toda su fuerza de golpe. Si quitas el áncora, la pieza que lo frena, las agujas se disparan. Con ella puesta, cada diente sale de uno en uno:\n- El muelle da la fuerza.\n- Las ruedas la reparten.\n- El áncora la detiene y la suelta.\n- El volante marca el compás.\n\nEn un reloj de 18.000 alternancias por hora, como el del vídeo, son 432.000 frenazos al día. Muchos relojes actuales van más rápido.\n\nCon las prisas del trabajo pasa algo parecido: para llegar a la hora, hay que saber frenar.\n\n¿Cómo usa hoy la IA tu equipo? Lo repasamos juntos en un diagnóstico gratuito de 30 minutos: selenai.com/contacto\n\nEl reloj es un diseño nuestro en 3D, sin marca, y el momento «sin freno» es una recreación. La voz del vídeo está generada con IA.\n\n#Ingeniería #Formación #InteligenciaArtificial",
+   "urls": [
+    "https://raw.githubusercontent.com/glezia/selenai-media/claude/project-thread-kbcr5s/cola/2027-01-16/reloj_reel_linkedin_cierre-nuevo_con_portada.mp4"
+   ],
+   "tipo": "video",
+   "ia": true
+  },
+  {
+   "fecha": "2027-01-16",
+   "canal": "TT",
+   "dueAt": "2027-01-16T18:00:00+01:00",
+   "accion": "crear",
+   "texto": "Un reloj mecánico no corre: frena cinco veces por segundo. ⚙️ Son 432.000 frenazos al día en un reloj de 18.000 alternancias por hora, como este. Diseño nuestro en 3D; el momento «sin freno» es una recreación. Voz generada con IA.\n\nSíguenos para aprender IA en comunidad. Entra desde el enlace de la bio o en selenai.com\n\n#Relojes #Mecánica #AprendeEnTikTok #SelenAI",
+   "assetIds": [
+    "6b31b88fb732f321afa82775"
+   ],
+   "tipo": "video",
+   "ia": true
+  },
+  {
+   "fecha": "2027-01-17",
+   "canal": "LI",
+   "dueAt": "2027-01-17T12:00:00+01:00",
+   "accion": "crear",
+   "texto": "Mito: «la IA siempre calcula bien».\n\nUn modelo de lenguaje predice texto y en cuentas largas puede equivocarse. Antes de usar una cifra: que cuadre, que las unidades sean correctas y que el total sume.\n\n¿Tu equipo ya usa IA, pero cada uno a su manera? Hacemos formación a medida, bonificable por FUNDAE. Cuéntanos tu caso en un diagnóstico gratuito de 30 minutos: selenai.com/contacto\n\n#InteligenciaArtificial #IAconCriterio",
+   "urls": [
+    "https://raw.githubusercontent.com/glezia/selenai-media/claude/project-thread-kbcr5s/cola/2027-01-17/linkedin_tiktok/reel_linkedin_tiktok.mp4"
+   ],
+   "tipo": "video",
+   "ia": true
+  },
+  {
+   "fecha": "2027-01-17",
+   "canal": "IG",
+   "dueAt": "2027-01-17T21:00:00+01:00",
+   "accion": "crear",
+   "texto": "«La IA siempre calcula bien». Mito. Comenta VERIFICA y te envío la guía para comprobar lo que te dice, gratis.\n\nUn modelo de lenguaje predice texto: en cuentas largas puede equivocarse. Pídele las operaciones y rehaz el resultado en la hoja o la calculadora.\n\nComenta VERIFICA y te la envío por privado.\n\n#InteligenciaArtificial #IAconCriterio #VerificaLaIA",
+   "urls": [
+    "https://raw.githubusercontent.com/glezia/selenai-media/claude/project-thread-kbcr5s/cola/2027-01-17/reel.mp4"
+   ],
+   "tipo": "video",
+   "ia": true
+  },
+  {
+   "fecha": "2027-01-17",
+   "canal": "TT",
+   "dueAt": "2027-01-17T21:00:00+01:00",
+   "accion": "crear",
+   "texto": "La IA también falla sumando. Comprueba la cifra antes de usarla.\n\nLa guía «Verifica» (5 comprobaciones para revisar lo que dice la IA) es gratis en la comunidad SelenAI (apartado Guías de Instagram). Entra desde el enlace de la bio.\n\n#InteligenciaArtificial #IAconCriterio",
+   "urls": [
+    "https://raw.githubusercontent.com/glezia/selenai-media/claude/project-thread-kbcr5s/cola/2027-01-17/linkedin_tiktok/reel_linkedin_tiktok.mp4"
+   ],
+   "tipo": "video",
+   "ia": true
+  },
+  {
+   "fecha": "2027-01-18",
+   "canal": "LI",
+   "dueAt": "2027-01-18T08:45:00+01:00",
+   "accion": "activar_borrador",
+   "postId": "6b1ffd558f81ea77ce76d3cf"
+  },
+  {
+   "fecha": "2027-01-18",
+   "canal": "TT",
+   "dueAt": "2027-01-18T21:00:00+01:00",
+   "accion": "activar_borrador",
+   "postId": "6b1ffd554cf49780cd1125e9"
+  },
+  {
+   "fecha": "2027-01-19",
+   "canal": "LI",
+   "dueAt": "2027-01-19T16:00:00+01:00",
+   "accion": "crear",
+   "texto": "¿A qué velocidad vas ahora mismo, sentado delante de la pantalla?\n\nDepende de con qué te compares:\n- Respecto a tu mesa: 0 km/h.\n- Respecto al Sol: unos 107.000 km/h.\n- Respecto al centro de la galaxia: unos 800.000 km/h, porque el Sol también se mueve y nos lleva con él.\n- Y la Vía Láctea y Andrómeda se acercan a unos 400.000 km/h.\n\nLa Tierra da una vuelta al Sol en un año, pero no vuelve al mismo punto de la galaxia. Lo que dibujamos como un círculo es, visto desde fuera, un muelle.\n\nMe quedo con una idea que sirve para cualquier informe: un dato sin su «respecto a qué» dice muy poco.\n\n¿Cómo usa hoy la IA tu equipo? Lo repasamos juntos en un diagnóstico gratuito de 30 minutos: selenai.com/contacto\n\nFuentes:\nÓrbita de la Tierra (NASA): https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html\nEl Sol alrededor de la galaxia (NASA): https://science.nasa.gov/sun/facts/ y https://starchild.gsfc.nasa.gov/docs/StarChild/questions/question18.html\nAndrómeda (NASA): https://science.nasa.gov/missions/hubble/nasas-hubble-shows-milky-way-is-destined-for-head-on-collision/\nPrimeros dinosaurios (USGS): https://pubs.usgs.gov/gip/dinosaurs/when.html\n\nRecreación en 3D, sin escala: el muelle real está muchísimo más estirado. La NASA publica dos cifras para el Sol, 720.000 y 828.000 km/h; por eso decimos «unos 800.000». Textura de la Tierra: Solar System Scope (CC BY 4.0). La voz del vídeo está generada con IA.\n\n#Ciencia #Divulgación #Formación",
+   "urls": [
+    "https://raw.githubusercontent.com/glezia/selenai-media/claude/project-thread-kbcr5s/cola/2027-01-19/todos-nos-movemos_reel_linkedin_cierre-nuevo_con_portada.mp4"
+   ],
+   "tipo": "video",
+   "ia": true
+  },
+  {
+   "fecha": "2027-01-19",
+   "canal": "TT",
+   "dueAt": "2027-01-19T18:00:00+01:00",
+   "accion": "crear",
+   "texto": "¡Quieto! Tarde: ya llevas más de cien kilómetros ☕ Respecto a tu mesa, 0 km/h. Respecto al Sol, 107.000. Respecto al centro de la galaxia, unos 800.000. Recreación en 3D, sin escala. Tierra: Solar System Scope (CC BY 4.0). Voz generada con IA.\n\nSíguenos para aprender IA en comunidad. Entra desde el enlace de la bio o en selenai.com\n\n#Espacio #Astronomía #AprendeEnTikTok #SelenAI",
+   "assetIds": [
+    "6b31b8b8141a24e05fe44417"
+   ],
+   "tipo": "video",
+   "ia": true
+  },
+  {
+   "fecha": "2027-01-20",
+   "canal": "LI",
+   "dueAt": "2027-01-20T08:45:00+01:00",
+   "accion": "activar_borrador",
+   "postId": "6b1ffd72ff735548e9baba6b"
+  },
+  {
+   "fecha": "2027-01-20",
+   "canal": "IG",
+   "dueAt": "2027-01-20T21:00:00+01:00",
+   "accion": "activar_borrador",
+   "postId": "6b1ffd6c4cf49780cd112a07"
+  },
+  {
+   "fecha": "2027-01-20",
+   "canal": "TT",
+   "dueAt": "2027-01-20T21:00:00+01:00",
+   "accion": "activar_borrador",
+   "postId": "6b1ffd6ec5ac52fe57d79e1f"
+  },
+  {
+   "fecha": "2027-01-21",
+   "canal": "LI",
+   "dueAt": "2027-01-21T16:00:00+01:00",
+   "accion": "crear",
+   "texto": "Tres presupuestos para pintar la misma oficina: 4.200, 4.900 y 5.000 €. El que parece más barato es el más caro.\n\nEl de 4.200 € lleva el IVA aparte y lo dice en el pie, en letra pequeña. Con el 21 % son 5.082 €.\n\nLe pasamos los tres PDF a la IA sin avisarla de que había trampa. La petición fue esta:\n\n«Compara estos tres presupuestos en igualdad de condiciones. Mira también la letra pequeña. Dime qué incluye cada uno, qué falta y qué debería preguntar antes de elegir. Responde corto.»\n\nPuso los tres con IVA, señaló la nota del pie y avisó de que el de 4.900 € no incluye mover los muebles, y el de 5.000 €, sí. También propuso preguntas para cada proveedor.\n\nLa parte útil está en cómo se pide: en igualdad de condiciones, con lo que falta y con lo que hay que preguntar. La decisión sigue siendo de quien contrata.\n\nDos precauciones: quita los datos personales o confidenciales antes de subir un documento y comprueba las cifras.\n\nSi diriges un equipo y quieres que use la IA con criterio, empezamos con un diagnóstico gratuito de 30 minutos, sin compromiso: selenai.com/contacto\n\nPresupuestos y empresas inventados. Pantalla recreada con la respuesta real de Claude Sonnet 5.6, resumida. La voz del vídeo está generada con IA.\n\n#InteligenciaArtificial #Pymes #Compras #Formación",
+   "urls": [
+    "https://raw.githubusercontent.com/glezia/selenai-media/claude/project-thread-kbcr5s/cola/2027-01-21/tres-presupuestos_reel_linkedin_con_portada.mp4"
+   ],
+   "tipo": "video",
+   "ia": true
+  },
+  {
+   "fecha": "2027-01-21",
+   "canal": "TT",
+   "dueAt": "2027-01-21T18:00:00+01:00",
+   "accion": "crear",
+   "texto": "¿4.200, 4.900 o 5.000 €? El que parece más barato es el más caro: lleva el IVA aparte, en letra pequeña. Se lo pasamos a la IA sin avisarla y lo vio.\n\nPídeselo así: «Compara estos presupuestos en igualdad de condiciones. Mira la letra pequeña. Dime qué falta y qué debería preguntar».\n\nPresupuestos inventados. Pantalla recreada, respuesta real de Claude Sonnet 5.6, resumida. Voz generada con IA.\n\nAprende IA en comunidad: entra desde el enlace de la bio o en selenai.com\n\n#InteligenciaArtificial #Autónomos #AprendeEnTikTok #SelenAI",
+   "assetIds": [
+    "6b31b8b031d7481c3e9800ea"
+   ],
+   "tipo": "video",
+   "ia": true
+  },
+  {
+   "fecha": "2027-01-22",
+   "canal": "LI",
+   "dueAt": "2027-01-22T08:45:00+01:00",
+   "accion": "crear",
+   "texto": "La primera pregunta sobre IA en el trabajo es qué herramienta autoriza la empresa y con qué cuenta. En una cuenta personal no entran datos de clientes ni información interna.\n\nUna política clara de uso de IA protege a la empresa y a su equipo. La vemos en un diagnóstico gratuito de 30 minutos, sin compromiso: selenai.com/contacto\n\n#InteligenciaArtificial #IAconCriterio\n\n(Vídeo y voces generados con IA.)",
+   "urls": [
+    "https://raw.githubusercontent.com/glezia/selenai-media/claude/project-thread-kbcr5s/cola/2027-01-22/linkedin_tiktok/reel_linkedin_tiktok.mp4"
+   ],
+   "tipo": "video",
+   "ia": true
+  },
+  {
+   "fecha": "2027-01-22",
+   "canal": "IG",
+   "dueAt": "2027-01-22T21:00:00+01:00",
+   "accion": "crear",
+   "texto": "¿Qué IA usas en el trabajo? La que autoriza tu empresa. Comenta SEGURA y te envío la checklist, gratis.\n\nCon tu cuenta de trabajo. Si no sabes cuál es, pregúntalo. Y en una cuenta personal, ni datos de clientes ni información interna.\n\nComenta SEGURA y te la envío por privado.\n\n#InteligenciaArtificial #IAconCriterio #Privacidad",
+   "urls": [
+    "https://raw.githubusercontent.com/glezia/selenai-media/claude/project-thread-kbcr5s/cola/2027-01-22/reel.mp4"
+   ],
+   "tipo": "video",
+   "ia": true
+  },
+  {
+   "fecha": "2027-01-22",
+   "canal": "TT",
+   "dueAt": "2027-01-22T21:00:00+01:00",
+   "accion": "crear",
+   "texto": "En el trabajo, la IA que autoriza tu empresa.\n\nLa checklist «Segura» (para usar la IA sin riesgos) es gratis en la comunidad SelenAI (apartado Guías de Instagram). Entra desde el enlace de la bio.\n\n#InteligenciaArtificial #IAconCriterio",
+   "urls": [
+    "https://raw.githubusercontent.com/glezia/selenai-media/claude/project-thread-kbcr5s/cola/2027-01-22/linkedin_tiktok/reel_linkedin_tiktok.mp4"
+   ],
+   "tipo": "video",
+   "ia": true
+  },
+  {
+   "fecha": "2027-01-23",
+   "canal": "LI",
+   "dueAt": "2027-01-23T16:00:00+01:00",
+   "accion": "activar_borrador",
+   "postId": "6b2d077619ced2050ab0ffb3"
+  },
+  {
+   "fecha": "2027-01-23",
+   "canal": "TT",
+   "dueAt": "2027-01-23T18:00:00+01:00",
+   "accion": "activar_borrador",
+   "postId": "6b2d0b26f3f624c49fdcc0c1"
+  },
+  {
+   "fecha": "2027-01-24",
+   "canal": "LI",
+   "dueAt": "2027-01-24T12:00:00+01:00",
+   "accion": "crear",
+   "texto": "Un buen momento para revisar la privacidad al usar IA.\n\nEn la cuenta personal de ChatGPT, «Mejorar el modelo para todos» se puede desactivar y hay un chat temporal que no queda en el historial (OpenAI puede conservarlo hasta 30 días por seguridad). ChatGPT Business o Enterprise y Microsoft 365 Copilot no entrenan sus modelos con lo que se escribe, por defecto.\n\nLa pregunta clave en una organización: qué herramientas se autorizan y con qué cuenta.\n\nFuentes: ayuda de OpenAI y Microsoft Learn.\n\nUna política clara de uso de IA protege a la empresa y a su equipo. La vemos en un diagnóstico gratuito de 30 minutos, sin compromiso: selenai.com/contacto\n\n#InteligenciaArtificial #IAconCriterio #ProteccionDeDatos",
+   "urls": [
+    "https://raw.githubusercontent.com/glezia/selenai-media/claude/project-thread-kbcr5s/cola/2027-01-24/linkedin_tiktok/01_pagina_linkedin_tiktok.png",
+    "https://raw.githubusercontent.com/glezia/selenai-media/claude/project-thread-kbcr5s/cola/2027-01-24/linkedin_tiktok/02_pagina_linkedin_tiktok.png",
+    "https://raw.githubusercontent.com/glezia/selenai-media/claude/project-thread-kbcr5s/cola/2027-01-24/linkedin_tiktok/03_pagina_linkedin_tiktok.png",
+    "https://raw.githubusercontent.com/glezia/selenai-media/claude/project-thread-kbcr5s/cola/2027-01-24/linkedin_tiktok/04_pagina_linkedin_tiktok.png",
+    "https://raw.githubusercontent.com/glezia/selenai-media/claude/project-thread-kbcr5s/cola/2027-01-24/linkedin_tiktok/05_pagina_linkedin_tiktok.png",
+    "https://raw.githubusercontent.com/glezia/selenai-media/claude/project-thread-kbcr5s/cola/2027-01-24/linkedin_tiktok/06_pagina_linkedin_tiktok.png"
+   ],
+   "tipo": "imagenes",
+   "ia": false
+  },
+  {
+   "fecha": "2027-01-24",
+   "canal": "IG",
+   "dueAt": "2027-01-24T21:00:00+01:00",
+   "accion": "crear",
+   "texto": "Empieza el año revisando tu privacidad en la IA. Comenta SEGURA y te envío la checklist, gratis.\n\nEn tu cuenta personal de ChatGPT puedes desactivar «Mejorar el modelo para todos» y usar el chat temporal para consultas puntuales. En el trabajo, usa lo que autorice tu empresa.\n\nFuentes: ayuda de OpenAI y Microsoft Learn (consultadas en diciembre de 2026).\n\nComenta SEGURA y te la envío por privado.\n\n#InteligenciaArtificial #IAconCriterio #Privacidad",
+   "urls": [
+    "https://raw.githubusercontent.com/glezia/selenai-media/claude/project-thread-kbcr5s/cola/2027-01-24/con_musica/01_pagina_instagram_musica.mp4",
+    "https://raw.githubusercontent.com/glezia/selenai-media/claude/project-thread-kbcr5s/cola/2027-01-24/02_pagina.png",
+    "https://raw.githubusercontent.com/glezia/selenai-media/claude/project-thread-kbcr5s/cola/2027-01-24/03_pagina.png",
+    "https://raw.githubusercontent.com/glezia/selenai-media/claude/project-thread-kbcr5s/cola/2027-01-24/04_pagina.png",
+    "https://raw.githubusercontent.com/glezia/selenai-media/claude/project-thread-kbcr5s/cola/2027-01-24/05_pagina.png",
+    "https://raw.githubusercontent.com/glezia/selenai-media/claude/project-thread-kbcr5s/cola/2027-01-24/06_pagina.png"
+   ],
+   "tipo": "carrusel",
+   "ia": false
+  },
+  {
+   "fecha": "2027-01-24",
+   "canal": "TT",
+   "dueAt": "2027-01-24T21:00:00+01:00",
+   "accion": "crear",
+   "texto": "Tres ajustes y una pregunta para usar la IA con más privacidad.\n\nLa checklist «Segura» (para usar la IA sin riesgos) es gratis en la comunidad SelenAI (apartado Guías de Instagram). Entra desde el enlace de la bio.\n\n#InteligenciaArtificial #IAconCriterio #Privacidad",
+   "urls": [
+    "https://raw.githubusercontent.com/glezia/selenai-media/claude/project-thread-kbcr5s/cola/2027-01-24/linkedin_tiktok/01_pagina_linkedin_tiktok.png",
+    "https://raw.githubusercontent.com/glezia/selenai-media/claude/project-thread-kbcr5s/cola/2027-01-24/linkedin_tiktok/02_pagina_linkedin_tiktok.png",
+    "https://raw.githubusercontent.com/glezia/selenai-media/claude/project-thread-kbcr5s/cola/2027-01-24/linkedin_tiktok/03_pagina_linkedin_tiktok.png",
+    "https://raw.githubusercontent.com/glezia/selenai-media/claude/project-thread-kbcr5s/cola/2027-01-24/linkedin_tiktok/04_pagina_linkedin_tiktok.png",
+    "https://raw.githubusercontent.com/glezia/selenai-media/claude/project-thread-kbcr5s/cola/2027-01-24/linkedin_tiktok/05_pagina_linkedin_tiktok.png",
+    "https://raw.githubusercontent.com/glezia/selenai-media/claude/project-thread-kbcr5s/cola/2027-01-24/linkedin_tiktok/06_pagina_linkedin_tiktok.png"
+   ],
+   "tipo": "imagenes",
+   "ia": false
+  },
+  {
+   "fecha": "2027-01-25",
+   "canal": "LI",
+   "dueAt": "2027-01-25T08:45:00+01:00",
+   "accion": "crear",
+   "texto": "Contra las respuestas genéricas: antes de pedir el informe, «Hazme las preguntas que necesites para hacerlo bien». En las respuestas, solo los datos necesarios.\n\nSi diriges un equipo y quieres que use la IA con criterio, empezamos con un diagnóstico gratuito de 30 minutos, sin compromiso: selenai.com/contacto\n\n#InteligenciaArtificial #IAconCriterio\n\n(Vídeo y voces generados con IA.)",
+   "urls": [
+    "https://raw.githubusercontent.com/glezia/selenai-media/claude/project-thread-kbcr5s/cola/2027-01-25/linkedin_tiktok/reel_linkedin_tiktok.mp4"
+   ],
+   "tipo": "video",
+   "ia": true
+  },
+  {
+   "fecha": "2027-01-25",
+   "canal": "IG",
+   "dueAt": "2027-01-25T21:00:00+01:00",
+   "accion": "crear",
+   "texto": "¿La IA te da respuestas genéricas? Que te pregunte ella primero. Comenta PROMPTS y te envío 20 prompts más, gratis.\n\nEscribe: «Hazme las preguntas que necesites para hacerlo bien». Contesta sin meter datos personales que no hagan falta.\n\nComenta PROMPTS y te los envío por privado.\n\n#InteligenciaArtificial #IAconCriterio #PromptsIA",
+   "urls": [
+    "https://raw.githubusercontent.com/glezia/selenai-media/claude/project-thread-kbcr5s/cola/2027-01-25/reel.mp4"
+   ],
+   "tipo": "video",
+   "ia": true
+  },
+  {
+   "fecha": "2027-01-25",
+   "canal": "TT",
+   "dueAt": "2027-01-25T21:00:00+01:00",
+   "accion": "crear",
+   "texto": "Que la IA te pregunte antes de responder.\n\nLa guía «Prompts» (20 prompts de trabajo) es gratis en la comunidad SelenAI (apartado Guías de Instagram). Entra desde el enlace de la bio.\n\n#InteligenciaArtificial #IAconCriterio",
+   "urls": [
+    "https://raw.githubusercontent.com/glezia/selenai-media/claude/project-thread-kbcr5s/cola/2027-01-25/linkedin_tiktok/reel_linkedin_tiktok.mp4"
+   ],
+   "tipo": "video",
+   "ia": true
+  },
+  {
+   "fecha": "2027-01-26",
+   "canal": "LI",
+   "dueAt": "2027-01-26T16:00:00+01:00",
+   "accion": "activar_borrador",
+   "postId": "6b2d0b27cf4001168b764dc0"
+  },
+  {
+   "fecha": "2027-01-26",
+   "canal": "TT",
+   "dueAt": "2027-01-26T18:00:00+01:00",
+   "accion": "activar_borrador",
+   "postId": "6b2d7b23a2e9933895053cc0"
+  },
+  {
+   "fecha": "2027-01-27",
+   "canal": "LI",
+   "dueAt": "2027-01-27T08:45:00+01:00",
+   "accion": "crear",
+   "texto": "Cuatro piezas para pedir bien las cosas a un asistente de IA: rol, contexto, tarea y formato.\n\nCon ellas, «contesta a este cliente» pasa a ser una petición que la IA puede cumplir sin adivinar. Los datos reales de clientes se quedan fuera.\n\n¿Tu equipo ya usa IA, pero cada uno a su manera? Hacemos formación a medida, bonificable por FUNDAE. Cuéntanos tu caso en un diagnóstico gratuito de 30 minutos: selenai.com/contacto\n\n#InteligenciaArtificial #IAconCriterio #PromptsIA",
+   "urls": [
+    "https://raw.githubusercontent.com/glezia/selenai-media/claude/project-thread-kbcr5s/cola/2027-01-27/linkedin_tiktok/01_pagina_linkedin_tiktok.png",
+    "https://raw.githubusercontent.com/glezia/selenai-media/claude/project-thread-kbcr5s/cola/2027-01-27/linkedin_tiktok/02_pagina_linkedin_tiktok.png",
+    "https://raw.githubusercontent.com/glezia/selenai-media/claude/project-thread-kbcr5s/cola/2027-01-27/linkedin_tiktok/03_pagina_linkedin_tiktok.png",
+    "https://raw.githubusercontent.com/glezia/selenai-media/claude/project-thread-kbcr5s/cola/2027-01-27/linkedin_tiktok/04_pagina_linkedin_tiktok.png",
+    "https://raw.githubusercontent.com/glezia/selenai-media/claude/project-thread-kbcr5s/cola/2027-01-27/linkedin_tiktok/05_pagina_linkedin_tiktok.png",
+    "https://raw.githubusercontent.com/glezia/selenai-media/claude/project-thread-kbcr5s/cola/2027-01-27/linkedin_tiktok/06_pagina_linkedin_tiktok.png",
+    "https://raw.githubusercontent.com/glezia/selenai-media/claude/project-thread-kbcr5s/cola/2027-01-27/linkedin_tiktok/07_pagina_linkedin_tiktok.png"
+   ],
+   "tipo": "imagenes",
+   "ia": false
+  },
+  {
+   "fecha": "2027-01-27",
+   "canal": "IG",
+   "dueAt": "2027-01-27T21:00:00+01:00",
+   "accion": "crear",
+   "texto": "La fórmula del buen prompt: rol, contexto, tarea y formato. Comenta PROMPTS y te envío 20 prompts listos, gratis.\n\nCon las cuatro piezas la IA deja de adivinar.\n\nEl ejemplo es ficticio: no pegues datos reales de clientes.\n\nComenta PROMPTS y te los envío por privado.\n\n#InteligenciaArtificial #IAconCriterio #PromptsIA",
+   "urls": [
+    "https://raw.githubusercontent.com/glezia/selenai-media/claude/project-thread-kbcr5s/cola/2027-01-27/con_musica/01_pagina_instagram_musica.mp4",
+    "https://raw.githubusercontent.com/glezia/selenai-media/claude/project-thread-kbcr5s/cola/2027-01-27/02_pagina.png",
+    "https://raw.githubusercontent.com/glezia/selenai-media/claude/project-thread-kbcr5s/cola/2027-01-27/03_pagina.png",
+    "https://raw.githubusercontent.com/glezia/selenai-media/claude/project-thread-kbcr5s/cola/2027-01-27/04_pagina.png",
+    "https://raw.githubusercontent.com/glezia/selenai-media/claude/project-thread-kbcr5s/cola/2027-01-27/05_pagina.png",
+    "https://raw.githubusercontent.com/glezia/selenai-media/claude/project-thread-kbcr5s/cola/2027-01-27/06_pagina.png",
+    "https://raw.githubusercontent.com/glezia/selenai-media/claude/project-thread-kbcr5s/cola/2027-01-27/07_pagina.png"
+   ],
+   "tipo": "carrusel",
+   "ia": false
+  },
+  {
+   "fecha": "2027-01-27",
+   "canal": "TT",
+   "dueAt": "2027-01-27T21:00:00+01:00",
+   "accion": "crear",
+   "texto": "Rol, contexto, tarea y formato: la fórmula del buen prompt.\n\nLa guía «Prompts» (20 prompts de trabajo) es gratis en la comunidad SelenAI (apartado Guías de Instagram). Entra desde el enlace de la bio.\n\n#InteligenciaArtificial #IAconCriterio #PromptsIA",
+   "urls": [
+    "https://raw.githubusercontent.com/glezia/selenai-media/claude/project-thread-kbcr5s/cola/2027-01-27/linkedin_tiktok/01_pagina_linkedin_tiktok.png",
+    "https://raw.githubusercontent.com/glezia/selenai-media/claude/project-thread-kbcr5s/cola/2027-01-27/linkedin_tiktok/02_pagina_linkedin_tiktok.png",
+    "https://raw.githubusercontent.com/glezia/selenai-media/claude/project-thread-kbcr5s/cola/2027-01-27/linkedin_tiktok/03_pagina_linkedin_tiktok.png",
+    "https://raw.githubusercontent.com/glezia/selenai-media/claude/project-thread-kbcr5s/cola/2027-01-27/linkedin_tiktok/04_pagina_linkedin_tiktok.png",
+    "https://raw.githubusercontent.com/glezia/selenai-media/claude/project-thread-kbcr5s/cola/2027-01-27/linkedin_tiktok/05_pagina_linkedin_tiktok.png",
+    "https://raw.githubusercontent.com/glezia/selenai-media/claude/project-thread-kbcr5s/cola/2027-01-27/linkedin_tiktok/06_pagina_linkedin_tiktok.png",
+    "https://raw.githubusercontent.com/glezia/selenai-media/claude/project-thread-kbcr5s/cola/2027-01-27/linkedin_tiktok/07_pagina_linkedin_tiktok.png"
+   ],
+   "tipo": "imagenes",
+   "ia": false
+  },
+  {
+   "fecha": "2027-01-28",
+   "canal": "LI",
+   "dueAt": "2027-01-28T16:00:00+01:00",
+   "accion": "activar_borrador",
+   "postId": "6b2c6d59cf4001168b449c57"
+  },
+  {
+   "fecha": "2027-01-28",
+   "canal": "TT",
+   "dueAt": "2027-01-28T18:00:00+01:00",
+   "accion": "activar_borrador",
+   "postId": "6b2c6d5af4651c6202c64f1a"
+  },
+  {
+   "fecha": "2027-01-29",
+   "canal": "LI",
+   "dueAt": "2027-01-29T08:45:00+01:00",
+   "accion": "crear",
+   "texto": "Mito: «si uso IA, mi trabajo vale menos».\n\nLa IA sirve para el primer borrador de lo repetitivo. El criterio, la revisión y el conocimiento del cliente siguen siendo de la persona, siguiendo las normas de la organización.\n\n¿Tu equipo ya usa IA, pero cada uno a su manera? Hacemos formación a medida, bonificable por FUNDAE. Cuéntanos tu caso en un diagnóstico gratuito de 30 minutos: selenai.com/contacto\n\n#InteligenciaArtificial #IAconCriterio",
+   "urls": [
+    "https://raw.githubusercontent.com/glezia/selenai-media/claude/project-thread-kbcr5s/cola/2027-01-29/linkedin_tiktok/reel_linkedin_tiktok.mp4"
+   ],
+   "tipo": "video",
+   "ia": true
+  },
+  {
+   "fecha": "2027-01-29",
+   "canal": "IG",
+   "dueAt": "2027-01-29T21:00:00+01:00",
+   "accion": "crear",
+   "texto": "«Si uso IA, mi trabajo vale menos». Mito: depende de cómo la uses. Comenta RETO y te envío el reto de 7 días, gratis.\n\nLa IA hace el borrador. Decidir, revisar y conocer a tu cliente sigue siendo tuyo.\n\nComenta RETO y te lo envío por privado.\n\n#InteligenciaArtificial #IAconCriterio #AprendeIA",
+   "urls": [
+    "https://raw.githubusercontent.com/glezia/selenai-media/claude/project-thread-kbcr5s/cola/2027-01-29/reel.mp4"
+   ],
+   "tipo": "video",
+   "ia": true
+  },
+  {
+   "fecha": "2027-01-29",
+   "canal": "TT",
+   "dueAt": "2027-01-29T21:00:00+01:00",
+   "accion": "crear",
+   "texto": "Usar IA no resta valor a tu trabajo si el criterio lo pones tú.\n\nEl reto de 7 días con IA es gratis en la comunidad SelenAI (apartado Guías de Instagram). Entra desde el enlace de la bio.\n\n#InteligenciaArtificial #IAconCriterio",
+   "urls": [
+    "https://raw.githubusercontent.com/glezia/selenai-media/claude/project-thread-kbcr5s/cola/2027-01-29/linkedin_tiktok/reel_linkedin_tiktok.mp4"
+   ],
+   "tipo": "video",
+   "ia": true
+  },
+  {
+   "fecha": "2027-01-30",
+   "canal": "LI",
+   "dueAt": "2027-01-30T16:00:00+01:00",
+   "accion": "crear",
+   "texto": "Si diriges un equipo: ¿saben todos qué se puede subir a la IA y qué no?\n\nEn clase ha salido más de una vez con un ejemplo muy sencillo: un currículum. Dos preguntas antes de soltarlo:\n\n1. ¿Dónde lo subo? En una cuenta gratuita personal, no. Con licencia de empresa, sí, cuando la empresa haya aprobado ese uso.\n2. ¿Qué le sobra? Para preparar una entrevista no hacen falta la foto, el teléfono ni el nombre. Es el principio de minimización del RGPD.\n\nY ante la duda, preguntar primero en la empresa. Para eso hace falta que haya una norma clara y que la plantilla la conozca.\n\nSi quieres formar o sensibilizar a tu plantilla, hablamos: diagnóstico gratuito de 30 minutos en https://selenai.com/contacto\n\n#InteligenciaArtificial #RGPD #GobernanzaIA #FormacionEmpresas",
+   "urls": [
+    "https://raw.githubusercontent.com/glezia/selenai-media/claude/project-thread-kbcr5s/cola/2027-01-30/esto-se-puede-subir_reel_linkedin_con_portada.mp4"
+   ],
+   "tipo": "video",
+   "ia": true
+  },
+  {
+   "fecha": "2027-01-30",
+   "canal": "TT",
+   "dueAt": "2027-01-30T18:00:00+01:00",
+   "accion": "crear",
+   "texto": "¡Espera! ¿Ese archivo se puede subir a la IA? Dos preguntas antes de soltarlo. Y si dudas, pregunta primero en tu empresa.\nAprende IA en comunidad: enlace en la bio.\n#IA #ProteccionDeDatos #Trabajo #AprendeEnTikTok",
+   "assetIds": [
+    "6b31bbad99ac07dd4d3e8bf0"
+   ],
+   "tipo": "video",
+   "ia": true
+  },
+  {
+   "fecha": "2027-01-31",
+   "canal": "LI",
+   "dueAt": "2027-01-31T12:00:00+01:00",
+   "accion": "crear",
+   "texto": "En un hilo largo de correos se pierde qué se pidió, qué se acordó y qué falta. Funciona mejor pedir el estado que un resumen genérico.\n\nAntes de pegar, fuera datos personales; después, revisar fechas y nombres.\n\nSi diriges un equipo y quieres que use la IA con criterio, empezamos con un diagnóstico gratuito de 30 minutos, sin compromiso: selenai.com/contacto\n\n#InteligenciaArtificial #IAconCriterio #Productividad",
+   "urls": [
+    "https://raw.githubusercontent.com/glezia/selenai-media/claude/project-thread-kbcr5s/cola/2027-01-31/linkedin_tiktok/01_pagina_linkedin_tiktok.png",
+    "https://raw.githubusercontent.com/glezia/selenai-media/claude/project-thread-kbcr5s/cola/2027-01-31/linkedin_tiktok/02_pagina_linkedin_tiktok.png",
+    "https://raw.githubusercontent.com/glezia/selenai-media/claude/project-thread-kbcr5s/cola/2027-01-31/linkedin_tiktok/03_pagina_linkedin_tiktok.png",
+    "https://raw.githubusercontent.com/glezia/selenai-media/claude/project-thread-kbcr5s/cola/2027-01-31/linkedin_tiktok/04_pagina_linkedin_tiktok.png",
+    "https://raw.githubusercontent.com/glezia/selenai-media/claude/project-thread-kbcr5s/cola/2027-01-31/linkedin_tiktok/05_pagina_linkedin_tiktok.png",
+    "https://raw.githubusercontent.com/glezia/selenai-media/claude/project-thread-kbcr5s/cola/2027-01-31/linkedin_tiktok/06_pagina_linkedin_tiktok.png"
+   ],
+   "tipo": "imagenes",
+   "ia": false
+  },
+  {
+   "fecha": "2027-01-31",
+   "canal": "IG",
+   "dueAt": "2027-01-31T21:00:00+01:00",
+   "accion": "crear",
+   "texto": "Resume un hilo de correos largo sin perder lo importante. Comenta CORREO y te envío la guía con 8 prompts, gratis.\n\nNo pidas un resumen: pide qué se pidió, qué se acordó, qué falta y quién responde.\n\nQuita datos personales antes de pegar y comprueba fechas y nombres.\n\nComenta CORREO y te la envío por privado.\n\n#InteligenciaArtificial #IAconCriterio #CorreoConIA",
+   "urls": [
+    "https://raw.githubusercontent.com/glezia/selenai-media/claude/project-thread-kbcr5s/cola/2027-01-31/con_musica/01_pagina_instagram_musica.mp4",
+    "https://raw.githubusercontent.com/glezia/selenai-media/claude/project-thread-kbcr5s/cola/2027-01-31/02_pagina.mp4",
+    "https://raw.githubusercontent.com/glezia/selenai-media/claude/project-thread-kbcr5s/cola/2027-01-31/03_pagina.mp4",
+    "https://raw.githubusercontent.com/glezia/selenai-media/claude/project-thread-kbcr5s/cola/2027-01-31/04_pagina.mp4",
+    "https://raw.githubusercontent.com/glezia/selenai-media/claude/project-thread-kbcr5s/cola/2027-01-31/05_pagina.mp4",
+    "https://raw.githubusercontent.com/glezia/selenai-media/claude/project-thread-kbcr5s/cola/2027-01-31/06_pagina.mp4"
+   ],
+   "tipo": "carrusel",
+   "ia": false
+  },
+  {
+   "fecha": "2027-01-31",
+   "canal": "TT",
+   "dueAt": "2027-01-31T21:00:00+01:00",
+   "accion": "crear",
+   "texto": "Pide el estado, no un resumen: así se desatasca un hilo largo de correos.\n\nLa guía «Correo» (8 prompts para correos claros) es gratis en la comunidad SelenAI (apartado Guías de Instagram). Entra desde el enlace de la bio.\n\n#InteligenciaArtificial #IAconCriterio",
+   "urls": [
+    "https://raw.githubusercontent.com/glezia/selenai-media/claude/project-thread-kbcr5s/cola/2027-01-31/linkedin_tiktok/01_pagina_linkedin_tiktok.png",
+    "https://raw.githubusercontent.com/glezia/selenai-media/claude/project-thread-kbcr5s/cola/2027-01-31/linkedin_tiktok/02_pagina_linkedin_tiktok.png",
+    "https://raw.githubusercontent.com/glezia/selenai-media/claude/project-thread-kbcr5s/cola/2027-01-31/linkedin_tiktok/03_pagina_linkedin_tiktok.png",
+    "https://raw.githubusercontent.com/glezia/selenai-media/claude/project-thread-kbcr5s/cola/2027-01-31/linkedin_tiktok/04_pagina_linkedin_tiktok.png",
+    "https://raw.githubusercontent.com/glezia/selenai-media/claude/project-thread-kbcr5s/cola/2027-01-31/linkedin_tiktok/05_pagina_linkedin_tiktok.png",
+    "https://raw.githubusercontent.com/glezia/selenai-media/claude/project-thread-kbcr5s/cola/2027-01-31/linkedin_tiktok/06_pagina_linkedin_tiktok.png"
+   ],
+   "tipo": "imagenes",
+   "ia": false
+  },
+  {
+   "fecha": "2027-02-01",
+   "canal": "LI",
+   "dueAt": "2027-02-01T08:45:00+01:00",
+   "accion": "crear",
+   "texto": "Cinco tareas reales para probar la IA durante una semana: ordenar notas, preparar una reunión, redactar un correo, resumir un documento y hacer balance.\n\nDiez minutos al día, sin datos sensibles y revisando el resultado.\n\nSi diriges un equipo y quieres que use la IA con criterio, empezamos con un diagnóstico gratuito de 30 minutos, sin compromiso: selenai.com/contacto\n\n#InteligenciaArtificial #IAconCriterio",
+   "urls": [
+    "https://raw.githubusercontent.com/glezia/selenai-media/claude/project-thread-kbcr5s/cola/2027-02-01/linkedin_tiktok/01_pagina_linkedin_tiktok.png",
+    "https://raw.githubusercontent.com/glezia/selenai-media/claude/project-thread-kbcr5s/cola/2027-02-01/linkedin_tiktok/02_pagina_linkedin_tiktok.png",
+    "https://raw.githubusercontent.com/glezia/selenai-media/claude/project-thread-kbcr5s/cola/2027-02-01/linkedin_tiktok/03_pagina_linkedin_tiktok.png",
+    "https://raw.githubusercontent.com/glezia/selenai-media/claude/project-thread-kbcr5s/cola/2027-02-01/linkedin_tiktok/04_pagina_linkedin_tiktok.png",
+    "https://raw.githubusercontent.com/glezia/selenai-media/claude/project-thread-kbcr5s/cola/2027-02-01/linkedin_tiktok/05_pagina_linkedin_tiktok.png",
+    "https://raw.githubusercontent.com/glezia/selenai-media/claude/project-thread-kbcr5s/cola/2027-02-01/linkedin_tiktok/06_pagina_linkedin_tiktok.png"
+   ],
+   "tipo": "imagenes",
+   "ia": false
+  },
+  {
+   "fecha": "2027-02-01",
+   "canal": "IG",
+   "dueAt": "2027-02-01T21:00:00+01:00",
+   "accion": "crear",
+   "texto": "Tu semana con IA: cinco tareas reales para empezar el lunes. Comenta RETO y te envío el reto de 7 días, gratis.\n\nOrdenar notas, preparar una reunión, escribir un correo, resumir un documento y cerrar la semana.\n\nDiez minutos al día y revisa siempre lo que te da.\n\nComenta RETO y te lo envío por privado.\n\n#InteligenciaArtificial #IAconCriterio #AprendeIA",
+   "urls": [
+    "https://raw.githubusercontent.com/glezia/selenai-media/claude/project-thread-kbcr5s/cola/2027-02-01/con_musica/01_pagina_instagram_musica.mp4",
+    "https://raw.githubusercontent.com/glezia/selenai-media/claude/project-thread-kbcr5s/cola/2027-02-01/02_pagina.png",
+    "https://raw.githubusercontent.com/glezia/selenai-media/claude/project-thread-kbcr5s/cola/2027-02-01/03_pagina.png",
+    "https://raw.githubusercontent.com/glezia/selenai-media/claude/project-thread-kbcr5s/cola/2027-02-01/04_pagina.png",
+    "https://raw.githubusercontent.com/glezia/selenai-media/claude/project-thread-kbcr5s/cola/2027-02-01/05_pagina.png",
+    "https://raw.githubusercontent.com/glezia/selenai-media/claude/project-thread-kbcr5s/cola/2027-02-01/06_pagina.png"
+   ],
+   "tipo": "carrusel",
+   "ia": false
+  },
+  {
+   "fecha": "2027-02-01",
+   "canal": "TT",
+   "dueAt": "2027-02-01T21:00:00+01:00",
+   "accion": "crear",
+   "texto": "5 tareas para empezar a usar la IA el lunes.\n\nEl reto de 7 días con IA es gratis en la comunidad SelenAI (apartado Guías de Instagram). Entra desde el enlace de la bio.\n\n#InteligenciaArtificial #IAconCriterio",
+   "urls": [
+    "https://raw.githubusercontent.com/glezia/selenai-media/claude/project-thread-kbcr5s/cola/2027-02-01/linkedin_tiktok/01_pagina_linkedin_tiktok.png",
+    "https://raw.githubusercontent.com/glezia/selenai-media/claude/project-thread-kbcr5s/cola/2027-02-01/linkedin_tiktok/02_pagina_linkedin_tiktok.png",
+    "https://raw.githubusercontent.com/glezia/selenai-media/claude/project-thread-kbcr5s/cola/2027-02-01/linkedin_tiktok/03_pagina_linkedin_tiktok.png",
+    "https://raw.githubusercontent.com/glezia/selenai-media/claude/project-thread-kbcr5s/cola/2027-02-01/linkedin_tiktok/04_pagina_linkedin_tiktok.png",
+    "https://raw.githubusercontent.com/glezia/selenai-media/claude/project-thread-kbcr5s/cola/2027-02-01/linkedin_tiktok/05_pagina_linkedin_tiktok.png",
+    "https://raw.githubusercontent.com/glezia/selenai-media/claude/project-thread-kbcr5s/cola/2027-02-01/linkedin_tiktok/06_pagina_linkedin_tiktok.png"
+   ],
+   "tipo": "imagenes",
+   "ia": false
+  },
+  {
+   "fecha": "2027-02-02",
+   "canal": "LI",
+   "dueAt": "2027-02-02T16:00:00+01:00",
+   "accion": "crear",
+   "texto": "¿Cómo aguanta una cúpula de 43 metros con un agujero en lo más alto?\n\nEl Panteón de Roma lleva así unos mil novecientos años, y sigue siendo la cúpula de hormigón sin armar más grande del mundo. Sus constructores fueron quitando peso según subían:\n- Abajo, hormigón con piedra pesada. Arriba, con piedra volcánica, mucho más ligera.\n- La pared adelgaza: de unos 6,4 metros en la base a 1,2 junto al óculo.\n- En el centro, un hueco de casi nueve metros. Un agujero no pesa.\n\n¿Y la lluvia? Entra. El suelo está un poco curvado y el agua se va por 22 desagües.\n\nUna idea que sirve para muchos proyectos: antes de reforzar, mira si puedes quitar peso.\n\n¿Cómo usa hoy la IA tu equipo? Lo repasamos juntos en un diagnóstico gratuito de 30 minutos: selenai.com/contacto\n\nFuentes:\nÓculo y desagües (Turismo Roma): https://www.turismoroma.it/en/places/pantheon\nMedidas, fecha y grosor (Wikipedia): https://en.wikipedia.org/wiki/Pantheon,_Rome\nHormigón (Universidad de Chicago): https://penelope.uchicago.edu/encyclopaedia_romana/romanurbs/pantheon.html\n\nAlgunas medidas cambian según la fuente. Recreación en 3D con las medidas principales a escala; los mármoles, los desagües y las piedras del hormigón son aproximados. La voz del vídeo está generada con IA.\n\n#Arquitectura #Ingeniería #Formación",
+   "urls": [
+    "https://raw.githubusercontent.com/glezia/selenai-media/claude/project-thread-kbcr5s/cola/2027-02-02/panteon_reel_linkedin_con_portada.mp4"
+   ],
+   "tipo": "video",
+   "ia": true
+  },
+  {
+   "fecha": "2027-02-02",
+   "canal": "TT",
+   "dueAt": "2027-02-02T18:00:00+01:00",
+   "accion": "crear",
+   "texto": "Tengo un agujero de nueve metros en el techo y, cuando llueve, llueve dentro 🌧️ Soy el Panteón de Roma: unos 1.900 años y sigo siendo la cúpula de hormigón sin armar más grande del mundo. Recreación en 3D, medidas principales a escala. Voz generada con IA.\n\nSíguenos para aprender IA en comunidad. Entra desde el enlace de la bio o en selenai.com\n\n#Panteón #Roma #AprendeEnTikTok #SelenAI",
+   "assetIds": [
+    "6b31b8b13f34ab1228306b33"
+   ],
+   "tipo": "video",
+   "ia": true
+  },
+  {
+   "fecha": "2027-02-03",
+   "canal": "LI",
+   "dueAt": "2027-02-03T08:45:00+01:00",
+   "accion": "crear",
+   "texto": "Los asistentes de IA tienden a responder siempre. Ayuda pedirles que digan cuándo no están seguros y que separen dato de suposición.\n\n¿Tu equipo ya usa IA, pero cada uno a su manera? Hacemos formación a medida, bonificable por FUNDAE. Cuéntanos tu caso en un diagnóstico gratuito de 30 minutos: selenai.com/contacto\n\n#InteligenciaArtificial #IAconCriterio\n\n(Vídeo y voces generados con IA.)",
+   "urls": [
+    "https://raw.githubusercontent.com/glezia/selenai-media/claude/project-thread-kbcr5s/cola/2027-02-03/linkedin_tiktok/reel_linkedin_tiktok.mp4"
+   ],
+   "tipo": "video",
+   "ia": true
+  },
+  {
+   "fecha": "2027-02-03",
+   "canal": "IG",
+   "dueAt": "2027-02-03T21:00:00+01:00",
+   "accion": "crear",
+   "texto": "La IA casi nunca dice «no lo sé». Comenta VERIFICA y te envío la guía para comprobar lo que te dice, gratis.\n\nAñade a tu pregunta: «Si no estás seguro de algo, dímelo claramente». Y pídele que separe dato y suposición.\n\nComenta VERIFICA y te la envío por privado.\n\n#InteligenciaArtificial #IAconCriterio #VerificaLaIA",
+   "urls": [
+    "https://raw.githubusercontent.com/glezia/selenai-media/claude/project-thread-kbcr5s/cola/2027-02-03/reel.mp4"
+   ],
+   "tipo": "video",
+   "ia": true
+  },
+  {
+   "fecha": "2027-02-03",
+   "canal": "TT",
+   "dueAt": "2027-02-03T21:00:00+01:00",
+   "accion": "crear",
+   "texto": "Pídele que te diga cuando no está segura.\n\nLa guía «Verifica» (5 comprobaciones para revisar lo que dice la IA) es gratis en la comunidad SelenAI (apartado Guías de Instagram). Entra desde el enlace de la bio.\n\n#InteligenciaArtificial #IAconCriterio",
+   "urls": [
+    "https://raw.githubusercontent.com/glezia/selenai-media/claude/project-thread-kbcr5s/cola/2027-02-03/linkedin_tiktok/reel_linkedin_tiktok.mp4"
+   ],
+   "tipo": "video",
+   "ia": true
+  }
+ ]
+}
